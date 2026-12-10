@@ -7,7 +7,7 @@
 .env
 .env.*
 !.env.example
-data/annotated/review-state.json
+data/annotated/review-state*.json
 data/annotated/audit-log.json
 data/annotated/final-report.json
 node_modules

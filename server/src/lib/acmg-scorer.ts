@@ -48,6 +48,7 @@ export type ScoreInput = {
   siftPrediction: string | null; // e.g. "deleterious", "tolerated"
   polyphenPrediction: string | null; // e.g. "probably_damaging", "benign"
   populationAf: number | null; // max population allele frequency found, 0-1
+  populationAfSource?: string | null; // e.g. "dbSNP rs123 (GnomAD_genomes)" — cited in the evidence text
   hasKnownExistingVariant: boolean; // any colocated rsID at all (proxy for "not brand new")
 };
 
@@ -98,25 +99,26 @@ function gatherEvidence(input: ScoreInput): ScoringEvidence[] {
   }
 
   // BA1-like / BS1-like: population frequency.
+  const afCite = input.populationAfSource ? ` [${input.populationAfSource}]` : "";
   if (input.populationAf !== null) {
     if (input.populationAf > 0.05) {
       evidence.push({
         code: "BA1-like",
-        description: `Population allele frequency ${(input.populationAf * 100).toFixed(2)}% exceeds the 5% threshold ACMG uses to stand alone as benign`,
+        description: `Population allele frequency ${(input.populationAf * 100).toFixed(2)}% exceeds the 5% threshold ACMG uses to stand alone as benign${afCite}`,
         direction: "benign",
         strength: "strong",
       });
     } else if (input.populationAf > 0.01) {
       evidence.push({
         code: "BS1-like",
-        description: `Population allele frequency ${(input.populationAf * 100).toFixed(2)}% is higher than expected for a rare disease-causing variant`,
+        description: `Population allele frequency ${(input.populationAf * 100).toFixed(2)}% is higher than expected for a rare disease-causing variant${afCite}`,
         direction: "benign",
         strength: "moderate",
       });
     } else if (input.populationAf < 0.0001) {
       evidence.push({
         code: "PM2-like",
-        description: "Absent or extremely rare in population frequency data",
+        description: `Absent or extremely rare in population frequency data${afCite}`,
         direction: "pathogenic",
         strength: "moderate",
       });

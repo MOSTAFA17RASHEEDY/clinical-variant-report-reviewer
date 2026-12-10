@@ -1,5 +1,17 @@
 import { clinvarLookupByRsId, clinvarLookupByCoordinate, type ClinVarRecord } from "./ncbi.js";
 import type { VepVariant, VepTranscriptConsequence } from "./vep-types.js";
+import {
+  frequencyForVariant,
+  frequencyFromRefsnp,
+  type DbsnpSummary,
+  type RefsnpAlleleObservation,
+} from "./population-frequency.js";
+
+/** Pre-fetched frequency data for a whole run, keyed by rsID. */
+export type FrequencyData = {
+  summaries: Map<string, DbsnpSummary>;
+  refsnp: Map<string, RefsnpAlleleObservation[]>; // only fetched where summaries were ambiguous
+};
 
 export type AnnotatedVariant = {
   chrom: string;
@@ -15,6 +27,9 @@ export type AnnotatedVariant = {
   siftPrediction: string | null;
   polyphenPrediction: string | null;
   populationAf: number | null;
+  // Where populationAf came from, e.g. "dbSNP rs13042390 (GnomAD_genomes)" or
+  // "VEP --af" — null when no frequency could be attributed to this allele.
+  populationAfSource: string | null;
   clinvar: {
     source: "rsid" | "coordinate" | "none";
     exactMatch: boolean;
@@ -53,7 +68,34 @@ function extractMaxPopulationAf(v: VepVariant): number | null {
   return max;
 }
 
-export async function annotateVariant(v: VepVariant): Promise<AnnotatedVariant> {
+/**
+ * VEP's own --af data wins when present (offline-cache runs); otherwise the
+ * first colocated rsID whose dbSNP record yields an unambiguous frequency for
+ * this exact allele is used. See population-frequency.ts for the matching
+ * rules and why ambiguous cases are left as null.
+ */
+export function resolvePopulationAf(
+  v: VepVariant,
+  rsIds: string[],
+  freqData: FrequencyData | undefined,
+): { populationAf: number | null; populationAfSource: string | null } {
+  const vepAf = extractMaxPopulationAf(v);
+  if (vepAf !== null) return { populationAf: vepAf, populationAfSource: "VEP --af" };
+  for (const rsId of rsIds) {
+    const summary = freqData?.summaries.get(rsId);
+    const fromSummary = summary ? frequencyForVariant(summary, v.allele_string) : null;
+    const freq = fromSummary ?? (freqData?.refsnp.has(rsId)
+      ? frequencyFromRefsnp(rsId, freqData.refsnp.get(rsId)!, v.allele_string)
+      : null);
+    if (freq) return { populationAf: freq.af, populationAfSource: `dbSNP ${freq.rsId} (${freq.study})` };
+  }
+  return { populationAf: null, populationAfSource: null };
+}
+
+export async function annotateVariant(
+  v: VepVariant,
+  freqData?: FrequencyData,
+): Promise<AnnotatedVariant> {
   const tc = pickTranscriptConsequence(v);
   const gene = tc?.gene_symbol ?? null;
   const hgvsc = tc?.hgvsc ?? null;
@@ -74,7 +116,7 @@ export async function annotateVariant(v: VepVariant): Promise<AnnotatedVariant> 
     hgvsp: tc?.hgvsp ?? null,
     siftPrediction: tc?.sift_prediction ?? null,
     polyphenPrediction: tc?.polyphen_prediction ?? null,
-    populationAf: extractMaxPopulationAf(v),
+    ...resolvePopulationAf(v, rsIds, freqData),
   };
 
   if (rsIds.length > 0) {

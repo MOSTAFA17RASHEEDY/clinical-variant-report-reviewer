@@ -67,7 +67,12 @@ export type DraftReport = {
   significantVariantCount: number;
   drafts: VariantDraft[];
   failures: { variant: string; error: string }[];
-  nonSignificantSummary: { count: number; note: string; byConsequence: Record<string, number> };
+  nonSignificantSummary: {
+    count: number;
+    note: string;
+    byConsequence: Record<string, number>;
+    byTier?: Record<string, number>; // absent in reports generated before frequency lookup was added
+  };
 };
 
 export type ClassifiedVariant = {
@@ -84,6 +89,7 @@ export type ClassifiedVariant = {
   siftPrediction: string | null;
   polyphenPrediction: string | null;
   populationAf: number | null;
+  populationAfSource?: string | null;
   clinvar: { source: "rsid" | "coordinate" | "none"; exactMatch: boolean; records: ClinVarRecord[] };
   classification:
     | { source: "clinvar"; tier: AcmgTier; confidence: "confirmed"; clinvarRecord: ClinVarRecord }

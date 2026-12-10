@@ -14,6 +14,7 @@
     "test:clinvar": "tsx src/scripts/test-clinvar.ts",
     "test:annotate": "tsx src/scripts/test-annotate-pipeline.ts",
     "test:scorer": "tsx src/scripts/test-acmg-scorer.ts",
+    "test:frequency": "tsx src/scripts/test-population-frequency.ts",
     "test:classify": "tsx src/scripts/test-classify-pipeline.ts",
     "test:drafter": "tsx src/scripts/test-report-drafter.ts",
     "test:review": "tsx src/scripts/test-review-workflow.ts",

@@ -19,6 +19,7 @@ function base(overrides: Partial<ClassifiedVariant>): ClassifiedVariant {
     siftPrediction: null,
     polyphenPrediction: null,
     populationAf: null,
+    populationAfSource: null,
     clinvar: { source: "none", exactMatch: false, records: [] },
     classification: { source: "simplified-scorer", tier: "VUS", confidence: "low", evidence: [], simplified: true },
     ...overrides,

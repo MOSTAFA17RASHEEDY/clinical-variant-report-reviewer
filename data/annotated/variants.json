@@ -17,7 +17,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.254324,
+    "populationAfSource": "dbSNP rs13042390 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -42,7 +43,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.953225,
+    "populationAfSource": "dbSNP rs6057071 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -67,7 +69,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.31958,
+    "populationAfSource": "dbSNP rs6118851 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -93,6 +96,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -117,7 +121,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.734746,
+    "populationAfSource": "dbSNP rs6039649 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -142,7 +147,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.376354,
+    "populationAfSource": "dbSNP rs17507263 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -167,7 +173,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.742364,
+    "populationAfSource": "dbSNP rs6108374 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -192,7 +199,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.430303,
+    "populationAfSource": "dbSNP rs4816196 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -217,7 +225,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.175901,
+    "populationAfSource": "dbSNP rs8115116 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -242,7 +251,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.870851,
+    "populationAfSource": "dbSNP rs6087099 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -267,7 +277,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.544766,
+    "populationAfSource": "dbSNP rs6057072 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -292,7 +303,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.161491,
+    "populationAfSource": "dbSNP rs56242456 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -316,6 +328,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -339,7 +352,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.560437,
+    "populationAfSource": "dbSNP rs6118852 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -363,7 +377,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.468637,
+    "populationAfSource": "dbSNP rs4816197 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -387,7 +402,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.534021,
+    "populationAfSource": "dbSNP rs4816198 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -411,7 +427,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.891656,
+    "populationAfSource": "dbSNP rs4816199 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -435,7 +452,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.360817,
+    "populationAfSource": "dbSNP rs7343217 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -459,7 +477,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.908708,
+    "populationAfSource": "dbSNP rs2327258 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -482,6 +501,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -505,7 +525,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.160425,
+    "populationAfSource": "dbSNP rs4078321 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -529,7 +550,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.908684,
+    "populationAfSource": "dbSNP rs724674 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -553,7 +575,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.367253,
+    "populationAfSource": "dbSNP rs33958670 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -577,7 +600,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.166106,
+    "populationAfSource": "dbSNP rs12480468 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -601,7 +625,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.165904,
+    "populationAfSource": "dbSNP rs12481612 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -625,7 +650,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.752847,
+    "populationAfSource": "dbSNP rs6057073 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -649,7 +675,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.910795,
+    "populationAfSource": "dbSNP rs6057075 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -673,7 +700,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.160072,
+    "populationAfSource": "dbSNP rs8120767 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -697,7 +725,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.165245,
+    "populationAfSource": "dbSNP rs148718039 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -722,7 +751,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.90861,
+    "populationAfSource": "dbSNP rs6057077 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -747,7 +777,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.165483,
+    "populationAfSource": "dbSNP rs11906558 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -772,7 +803,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.165571,
+    "populationAfSource": "dbSNP rs11908046 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -797,7 +829,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.908556,
+    "populationAfSource": "dbSNP rs6039651 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -822,7 +855,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.162884,
+    "populationAfSource": "dbSNP rs11908059 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -847,7 +881,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.165258,
+    "populationAfSource": "dbSNP rs34769127 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -872,7 +907,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.360902,
+    "populationAfSource": "dbSNP rs6133776 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -897,7 +933,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.361125,
+    "populationAfSource": "dbSNP rs4816200 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -922,7 +959,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.162608,
+    "populationAfSource": "dbSNP rs66533940 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -947,7 +985,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.162336,
+    "populationAfSource": "dbSNP rs151245001 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -972,7 +1011,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.725682,
+    "populationAfSource": "dbSNP rs33995818 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -997,7 +1037,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.75729,
+    "populationAfSource": "dbSNP rs4816201 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1021,6 +1062,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1045,7 +1087,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.168287,
+    "populationAfSource": "dbSNP rs6057079 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1070,7 +1113,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.1644,
+    "populationAfSource": "dbSNP rs6057080 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1095,7 +1139,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.53609,
+    "populationAfSource": "dbSNP rs6133777 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1120,7 +1165,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.239688,
+    "populationAfSource": "dbSNP rs6118853 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1145,7 +1191,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.535463,
+    "populationAfSource": "dbSNP rs6039652 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1170,7 +1217,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.255355,
+    "populationAfSource": "dbSNP rs6039653 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1195,7 +1243,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.05691,
+    "populationAfSource": "dbSNP rs13037049 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1220,7 +1269,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.107367,
+    "populationAfSource": "dbSNP rs35359582 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1245,7 +1295,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.24065,
+    "populationAfSource": "dbSNP rs764002 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1270,7 +1321,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.788001,
+    "populationAfSource": "dbSNP rs1986772 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1295,7 +1347,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.240456,
+    "populationAfSource": "dbSNP rs6039654 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1320,7 +1373,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.244002,
+    "populationAfSource": "dbSNP rs6516539 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1345,7 +1399,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.171066,
+    "populationAfSource": "dbSNP rs8118526 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1371,6 +1426,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1394,6 +1450,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1418,7 +1475,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779436,
+    "populationAfSource": "dbSNP rs6057081 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1443,7 +1501,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.53873,
+    "populationAfSource": "dbSNP rs6133778 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1468,7 +1527,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779514,
+    "populationAfSource": "dbSNP rs6133779 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1493,7 +1553,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779566,
+    "populationAfSource": "dbSNP rs6039655 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1518,7 +1579,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779803,
+    "populationAfSource": "dbSNP rs6057082 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1543,7 +1605,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779263,
+    "populationAfSource": "dbSNP rs6057083 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1568,7 +1631,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779163,
+    "populationAfSource": "dbSNP rs57948574 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1593,7 +1657,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.538664,
+    "populationAfSource": "dbSNP rs4816203 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1618,7 +1683,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.538683,
+    "populationAfSource": "dbSNP rs4813908 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1643,7 +1709,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787952,
+    "populationAfSource": "dbSNP rs4816204 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1668,7 +1735,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787975,
+    "populationAfSource": "dbSNP rs6057087 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1693,7 +1761,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.538695,
+    "populationAfSource": "dbSNP rs6057088 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1718,7 +1787,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779295,
+    "populationAfSource": "dbSNP rs6057089 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1743,7 +1813,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.534791,
+    "populationAfSource": "dbSNP rs6077626 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1768,7 +1839,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779615,
+    "populationAfSource": "dbSNP rs1535165 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1792,6 +1864,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1816,7 +1889,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779566,
+    "populationAfSource": "dbSNP rs1535166 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1840,7 +1914,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.538372,
+    "populationAfSource": "dbSNP rs2876191 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1864,7 +1939,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779587,
+    "populationAfSource": "dbSNP rs1535167 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1888,7 +1964,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787967,
+    "populationAfSource": "dbSNP rs1535168 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1912,7 +1989,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779073,
+    "populationAfSource": "dbSNP rs1535169 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1936,7 +2014,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.788024,
+    "populationAfSource": "dbSNP rs4404352 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1960,7 +2039,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.170977,
+    "populationAfSource": "dbSNP rs4555427 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -1984,7 +2064,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779156,
+    "populationAfSource": "dbSNP rs4569544 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2008,7 +2089,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.78799,
+    "populationAfSource": "dbSNP rs4417777 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2031,6 +2113,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2054,7 +2137,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.776455,
+    "populationAfSource": "dbSNP rs2327260 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2078,7 +2162,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779418,
+    "populationAfSource": "dbSNP rs2144570 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2102,7 +2187,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779544,
+    "populationAfSource": "dbSNP rs6057090 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2126,7 +2212,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.538576,
+    "populationAfSource": "dbSNP rs926982 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2150,7 +2237,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779435,
+    "populationAfSource": "dbSNP rs926984 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2174,7 +2262,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.77953,
+    "populationAfSource": "dbSNP rs2064653 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2198,7 +2287,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779495,
+    "populationAfSource": "dbSNP rs6057091 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2222,7 +2312,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779447,
+    "populationAfSource": "dbSNP rs1988590 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2246,7 +2337,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787978,
+    "populationAfSource": "dbSNP rs1988591 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2270,7 +2362,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.016124,
+    "populationAfSource": "dbSNP rs113552177 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2293,6 +2386,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2317,6 +2411,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2340,7 +2435,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779593,
+    "populationAfSource": "dbSNP rs6057092 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2364,7 +2460,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779344,
+    "populationAfSource": "dbSNP rs6057093 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2388,7 +2485,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787933,
+    "populationAfSource": "dbSNP rs2064654 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2412,7 +2510,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.251656,
+    "populationAfSource": "dbSNP rs10485737 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2436,7 +2535,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.05217,
+    "populationAfSource": "dbSNP rs5840348 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2460,7 +2560,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.907526,
+    "populationAfSource": "dbSNP rs725567 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2484,7 +2585,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.171167,
+    "populationAfSource": "dbSNP rs725566 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2508,7 +2610,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779536,
+    "populationAfSource": "dbSNP rs725565 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2532,7 +2635,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779674,
+    "populationAfSource": "dbSNP rs6057094 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2556,7 +2660,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 1,
+    "populationAfSource": "dbSNP rs6077631 (GnomAD_exomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2580,7 +2685,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.540883,
+    "populationAfSource": "dbSNP rs6108375 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2604,7 +2710,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779464,
+    "populationAfSource": "dbSNP rs6108376 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2628,7 +2735,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.353334,
+    "populationAfSource": "dbSNP rs6118856 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2652,7 +2760,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779451,
+    "populationAfSource": "dbSNP rs926985 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2676,7 +2785,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779638,
+    "populationAfSource": "dbSNP rs6057095 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2700,7 +2810,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.631944,
+    "populationAfSource": "dbSNP rs144692547 (GnomAD_exomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2724,7 +2835,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.17112,
+    "populationAfSource": "dbSNP rs11904989 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2748,7 +2860,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.365689,
+    "populationAfSource": "dbSNP rs2207850 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2773,7 +2886,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.778551,
+    "populationAfSource": "dbSNP rs1884399 (GnomAD_genomes)",
     "clinvar": {
       "source": "coordinate",
       "exactMatch": false,
@@ -2813,7 +2927,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787922,
+    "populationAfSource": "dbSNP rs1884400 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2838,7 +2953,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.77924,
+    "populationAfSource": "dbSNP rs2876192 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2862,6 +2978,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2886,7 +3003,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.787506,
+    "populationAfSource": "dbSNP rs5840350 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2911,7 +3029,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779886,
+    "populationAfSource": "dbSNP rs2876193 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2936,7 +3055,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779469,
+    "populationAfSource": "dbSNP rs6087107 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2961,7 +3081,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.183349,
+    "populationAfSource": "dbSNP rs12479925 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -2985,6 +3106,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3008,6 +3130,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3033,6 +3156,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3058,6 +3182,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3082,7 +3207,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.175468,
+    "populationAfSource": "dbSNP rs12481420 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3107,7 +3233,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.909651,
+    "populationAfSource": "dbSNP rs4574174 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3132,7 +3259,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779469,
+    "populationAfSource": "dbSNP rs6057096 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3157,7 +3285,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.7796,
+    "populationAfSource": "dbSNP rs6039657 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3182,7 +3311,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.712506,
+    "populationAfSource": "dbSNP rs6057097 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3207,7 +3337,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779794,
+    "populationAfSource": "dbSNP rs6118861 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3231,6 +3362,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3256,6 +3388,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3280,7 +3413,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.39529,
+    "populationAfSource": "dbSNP rs6133780 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3305,7 +3439,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.52828,
+    "populationAfSource": "dbSNP rs6133781 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3329,6 +3464,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3353,7 +3489,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.557273,
+    "populationAfSource": "dbSNP rs112979623 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3378,7 +3515,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.739001,
+    "populationAfSource": "dbSNP rs6133782 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3403,7 +3541,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.171067,
+    "populationAfSource": "dbSNP rs513998 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3427,6 +3566,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3450,7 +3590,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779399,
+    "populationAfSource": "dbSNP rs517531 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3474,7 +3615,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779551,
+    "populationAfSource": "dbSNP rs582827 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3498,7 +3640,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.515973,
+    "populationAfSource": "dbSNP rs6039659 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3522,7 +3665,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.779513,
+    "populationAfSource": "dbSNP rs641722 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3547,6 +3691,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3570,7 +3715,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.776527,
+    "populationAfSource": "dbSNP rs546821 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3594,7 +3740,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.776981,
+    "populationAfSource": "dbSNP rs548863 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3618,7 +3765,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.784914,
+    "populationAfSource": "dbSNP rs33922005 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3642,7 +3790,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.722049,
+    "populationAfSource": "dbSNP rs574425 (1000Genomes_30X)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3666,7 +3815,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.51853,
+    "populationAfSource": "dbSNP rs7270107 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3690,7 +3840,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.776624,
+    "populationAfSource": "dbSNP rs6057102 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3714,7 +3865,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.768935,
+    "populationAfSource": "dbSNP rs575394 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3738,7 +3890,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.776833,
+    "populationAfSource": "dbSNP rs657453 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3762,7 +3915,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.767371,
+    "populationAfSource": "dbSNP rs657490 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3786,7 +3940,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.384924,
+    "populationAfSource": "dbSNP rs6141099 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3810,7 +3965,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.80278,
+    "populationAfSource": "dbSNP rs199944001 (1000Genomes_30X)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3834,7 +3990,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.768664,
+    "populationAfSource": "dbSNP rs201145155 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3858,7 +4015,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00257,
+    "populationAfSource": "dbSNP rs57536964 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3881,6 +4039,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3904,7 +4063,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.255325,
+    "populationAfSource": "dbSNP rs57357029 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3928,7 +4088,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.784873,
+    "populationAfSource": "dbSNP rs577258 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3952,7 +4113,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.769195,
+    "populationAfSource": "dbSNP rs577383 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -3976,7 +4138,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.203175,
+    "populationAfSource": "dbSNP rs670350 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4000,7 +4163,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.4934,
+    "populationAfSource": "dbSNP rs6057108 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4023,6 +4187,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4047,6 +4212,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4070,7 +4236,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.19214,
+    "populationAfSource": "dbSNP rs113024248 (GnomAD_exomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4094,7 +4261,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.591988,
+    "populationAfSource": "dbSNP rs12106014 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4118,7 +4286,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.479676,
+    "populationAfSource": "dbSNP rs512313 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4142,7 +4311,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.248202,
+    "populationAfSource": "dbSNP rs570855 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4166,7 +4336,8 @@
     "hgvsp": "ENSP00000367644.1:p.Gly48=",
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.620247,
+    "populationAfSource": "dbSNP rs575534 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4190,7 +4361,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.245151,
+    "populationAfSource": "dbSNP rs596203 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4214,7 +4386,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.2720576,
+    "populationAfSource": "dbSNP rs4813909 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4238,7 +4411,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00004,
+    "populationAfSource": "dbSNP rs73069599 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4263,6 +4437,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4286,7 +4461,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.2569381,
+    "populationAfSource": "dbSNP rs685723 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4310,7 +4486,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.251068,
+    "populationAfSource": "dbSNP rs687514 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4333,6 +4510,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4356,7 +4534,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.247792,
+    "populationAfSource": "dbSNP rs514832 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4380,7 +4559,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.247769,
+    "populationAfSource": "dbSNP rs594811 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4403,6 +4583,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4426,7 +4607,8 @@
     "hgvsp": "ENSP00000367644.1:p.Leu324Gln",
     "siftPrediction": "tolerated",
     "polyphenPrediction": "benign",
-    "populationAf": null,
+    "populationAf": 0.2478755,
+    "populationAfSource": "dbSNP rs652633 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4449,6 +4631,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4472,7 +4655,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.591597,
+    "populationAfSource": "dbSNP rs668091 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4496,7 +4680,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.97785,
+    "populationAfSource": "dbSNP rs669985 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4520,7 +4705,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.251917,
+    "populationAfSource": "dbSNP rs558493 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4544,7 +4730,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.248166,
+    "populationAfSource": "dbSNP rs681750 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4568,7 +4755,8 @@
     "hgvsp": "ENSP00000367644.1:p.Ala582=",
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.248377,
+    "populationAfSource": "dbSNP rs683145 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4592,7 +4780,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.648969,
+    "populationAfSource": "dbSNP rs479039 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4616,7 +4805,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.491711,
+    "populationAfSource": "dbSNP rs3062976 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4640,7 +4830,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.261374,
+    "populationAfSource": "dbSNP rs604452 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4664,7 +4855,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.402756,
+    "populationAfSource": "dbSNP rs149027653 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4688,7 +4880,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.157974,
+    "populationAfSource": "dbSNP rs2327261 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4711,6 +4904,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4733,6 +4927,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4756,7 +4951,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.252791,
+    "populationAfSource": "dbSNP rs518364 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4780,7 +4976,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.25344,
+    "populationAfSource": "dbSNP rs678696 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4803,6 +5000,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4826,7 +5024,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.309305,
+    "populationAfSource": "dbSNP rs71332905 (1000Genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4850,7 +5049,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.171933,
+    "populationAfSource": "dbSNP rs6057119 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4874,7 +5074,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.614356,
+    "populationAfSource": "dbSNP rs559129 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4897,6 +5098,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4920,7 +5122,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.729654,
+    "populationAfSource": "dbSNP rs631317 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4944,7 +5147,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.343105,
+    "populationAfSource": "dbSNP rs633445 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4968,7 +5172,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.730439,
+    "populationAfSource": "dbSNP rs633841 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -4992,7 +5197,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.012666,
+    "populationAfSource": "dbSNP rs73071529 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5017,7 +5223,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.318179,
+    "populationAfSource": "dbSNP rs663380 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5042,7 +5249,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.511,
+    "populationAfSource": "dbSNP rs674630 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5067,7 +5275,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.35913,
+    "populationAfSource": "dbSNP rs572752 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5093,6 +5302,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5117,7 +5327,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.775228,
+    "populationAfSource": "dbSNP rs583827 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5142,7 +5353,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.373726,
+    "populationAfSource": "dbSNP rs660454 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5167,7 +5379,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.373473,
+    "populationAfSource": "dbSNP rs565455 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5192,7 +5405,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.026747,
+    "populationAfSource": "dbSNP rs73071551 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5217,7 +5431,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.240211,
+    "populationAfSource": "dbSNP rs531797 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5243,6 +5458,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5267,7 +5483,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.492459,
+    "populationAfSource": "dbSNP rs507568 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5292,7 +5509,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.383674,
+    "populationAfSource": "dbSNP rs530271 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5317,7 +5535,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.493351,
+    "populationAfSource": "dbSNP rs604416 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5342,7 +5561,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00502,
+    "populationAfSource": "dbSNP rs766265442 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5367,7 +5587,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.491911,
+    "populationAfSource": "dbSNP rs490505 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5392,7 +5613,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.054231,
+    "populationAfSource": "dbSNP rs6039684 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5417,7 +5639,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.183454,
+    "populationAfSource": "dbSNP rs78820543 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5441,6 +5664,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5465,7 +5689,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.782508,
+    "populationAfSource": "dbSNP rs552048 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5490,7 +5715,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.15622,
+    "populationAfSource": "dbSNP rs6032780 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5515,7 +5741,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.157257,
+    "populationAfSource": "dbSNP rs6039685 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5540,7 +5767,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.054488,
+    "populationAfSource": "dbSNP rs6032786 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5565,7 +5793,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.116946,
+    "populationAfSource": "dbSNP rs73071570 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5590,7 +5819,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.767494,
+    "populationAfSource": "dbSNP rs614270 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5615,7 +5845,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.297523,
+    "populationAfSource": "dbSNP rs2327236 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5640,7 +5871,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.168454,
+    "populationAfSource": "dbSNP rs2327237 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5665,7 +5897,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.770154,
+    "populationAfSource": "dbSNP rs617891 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5690,7 +5923,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.177693,
+    "populationAfSource": "dbSNP rs6032787 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5716,6 +5950,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5740,7 +5975,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.656285,
+    "populationAfSource": "dbSNP rs644043 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5765,7 +6001,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.462648,
+    "populationAfSource": "dbSNP rs644160 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5790,7 +6027,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.618359,
+    "populationAfSource": "dbSNP rs506458 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5815,7 +6053,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.049114,
+    "populationAfSource": "dbSNP rs73071588 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5840,7 +6079,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.279384,
+    "populationAfSource": "dbSNP rs473369 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5865,7 +6105,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.289953,
+    "populationAfSource": "dbSNP rs474169 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5890,7 +6131,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.801824,
+    "populationAfSource": "dbSNP rs644145 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5915,7 +6157,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.282671,
+    "populationAfSource": "dbSNP rs685573 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5940,7 +6183,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.811717,
+    "populationAfSource": "dbSNP rs592026 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5965,7 +6209,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.81164,
+    "populationAfSource": "dbSNP rs592889 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -5990,7 +6235,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.173739,
+    "populationAfSource": "dbSNP rs513535 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6015,7 +6261,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812479,
+    "populationAfSource": "dbSNP rs127733 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6040,7 +6287,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812408,
+    "populationAfSource": "dbSNP rs595987 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6065,7 +6313,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812679,
+    "populationAfSource": "dbSNP rs607331 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6090,7 +6339,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.169307,
+    "populationAfSource": "dbSNP rs608188 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6115,7 +6365,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.266176,
+    "populationAfSource": "dbSNP rs544718 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6140,7 +6391,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810752,
+    "populationAfSource": "dbSNP rs609932 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6164,6 +6416,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6188,7 +6441,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810575,
+    "populationAfSource": "dbSNP rs621673 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6213,7 +6467,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810669,
+    "populationAfSource": "dbSNP rs498420 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6238,7 +6493,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812071,
+    "populationAfSource": "dbSNP rs624398 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6263,7 +6519,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810669,
+    "populationAfSource": "dbSNP rs624401 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6288,7 +6545,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810362,
+    "populationAfSource": "dbSNP rs624419 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6313,7 +6571,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812535,
+    "populationAfSource": "dbSNP rs624824 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6338,7 +6597,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812008,
+    "populationAfSource": "dbSNP rs500269 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6362,6 +6622,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6386,7 +6647,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810469,
+    "populationAfSource": "dbSNP rs4053110 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6411,7 +6673,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810597,
+    "populationAfSource": "dbSNP rs2876185 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6436,7 +6699,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.292915,
+    "populationAfSource": "dbSNP rs637625 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6461,7 +6725,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.812599,
+    "populationAfSource": "dbSNP rs526819 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6487,6 +6752,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6511,7 +6777,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.857544,
+    "populationAfSource": "dbSNP rs670562 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6536,7 +6803,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.344616,
+    "populationAfSource": "dbSNP rs671426 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6561,7 +6829,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.271152,
+    "populationAfSource": "dbSNP rs563455 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6586,7 +6855,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.268987,
+    "populationAfSource": "dbSNP rs590717 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6611,7 +6881,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.447883,
+    "populationAfSource": "dbSNP rs33990219 (1000Genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6636,7 +6907,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.271257,
+    "populationAfSource": "dbSNP rs2423481 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6661,7 +6933,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.269519,
+    "populationAfSource": "dbSNP rs543895 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6686,7 +6959,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.013009,
+    "populationAfSource": "dbSNP rs56124148 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6711,7 +6985,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.271831,
+    "populationAfSource": "dbSNP rs570383 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6737,6 +7012,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6761,7 +7037,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.348849,
+    "populationAfSource": "dbSNP rs489548 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6786,7 +7063,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.280916,
+    "populationAfSource": "dbSNP rs515940 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6811,7 +7089,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.34939,
+    "populationAfSource": "dbSNP rs518701 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6836,7 +7115,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809169,
+    "populationAfSource": "dbSNP rs520453 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6861,7 +7141,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808545,
+    "populationAfSource": "dbSNP rs652086 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6886,7 +7167,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.19159,
+    "populationAfSource": "dbSNP rs33957056 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6911,7 +7193,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808673,
+    "populationAfSource": "dbSNP rs652126 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6936,7 +7219,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.80912,
+    "populationAfSource": "dbSNP rs652494 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6961,7 +7245,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.815354,
+    "populationAfSource": "dbSNP rs6077657 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -6985,6 +7270,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7011,6 +7297,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7035,7 +7322,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.290185,
+    "populationAfSource": "dbSNP rs665397 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7060,7 +7348,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.80939,
+    "populationAfSource": "dbSNP rs550824 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7085,7 +7374,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809347,
+    "populationAfSource": "dbSNP rs666732 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7110,7 +7400,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.81087,
+    "populationAfSource": "dbSNP rs6108402 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7135,7 +7426,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.811464,
+    "populationAfSource": "dbSNP rs6108403 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7160,7 +7452,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.82054,
+    "populationAfSource": "dbSNP rs202071272 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7185,7 +7478,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.72243,
+    "populationAfSource": "dbSNP rs192729277 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7210,7 +7504,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.07129,
+    "populationAfSource": "dbSNP rs190179130 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7235,7 +7530,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.42404,
+    "populationAfSource": "dbSNP rs71184178 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7260,7 +7556,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.542897,
+    "populationAfSource": "dbSNP rs71330255 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7285,7 +7582,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00203,
+    "populationAfSource": "dbSNP rs796849023 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7309,6 +7607,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7333,7 +7632,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.846793,
+    "populationAfSource": "dbSNP rs184826422 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7359,6 +7659,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7384,6 +7685,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7408,7 +7710,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00008,
+    "populationAfSource": "dbSNP rs1299418093 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7434,6 +7737,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7459,6 +7763,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7482,6 +7787,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7506,7 +7812,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.27945,
+    "populationAfSource": "dbSNP rs71330257 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7531,7 +7838,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809067,
+    "populationAfSource": "dbSNP rs60346497 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7556,7 +7864,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.815664,
+    "populationAfSource": "dbSNP rs56176249 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7581,7 +7890,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.169691,
+    "populationAfSource": "dbSNP rs78421384 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7606,7 +7916,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.807727,
+    "populationAfSource": "dbSNP rs13044987 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7631,7 +7942,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.807927,
+    "populationAfSource": "dbSNP rs13043768 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7656,7 +7968,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808096,
+    "populationAfSource": "dbSNP rs13043626 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7681,7 +7994,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.806784,
+    "populationAfSource": "dbSNP rs13044995 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7706,7 +8020,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808108,
+    "populationAfSource": "dbSNP rs13045001 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7731,7 +8046,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808532,
+    "populationAfSource": "dbSNP rs13043786 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7755,6 +8071,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7779,7 +8096,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.80964,
+    "populationAfSource": "dbSNP rs585009 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7804,7 +8122,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808558,
+    "populationAfSource": "dbSNP rs508242 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7829,7 +8148,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.821398,
+    "populationAfSource": "dbSNP rs585404 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7854,7 +8174,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.290275,
+    "populationAfSource": "dbSNP rs585439 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7879,7 +8200,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.80934,
+    "populationAfSource": "dbSNP rs586791 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7904,7 +8226,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.80936,
+    "populationAfSource": "dbSNP rs532882 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7929,7 +8252,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809352,
+    "populationAfSource": "dbSNP rs534687 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7954,7 +8278,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.865778,
+    "populationAfSource": "dbSNP rs534882 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -7979,7 +8304,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809205,
+    "populationAfSource": "dbSNP rs562156 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8004,7 +8330,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808712,
+    "populationAfSource": "dbSNP rs55789726 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8029,7 +8356,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.821767,
+    "populationAfSource": "dbSNP rs619539 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8054,7 +8382,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809055,
+    "populationAfSource": "dbSNP rs34721538 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8079,7 +8408,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808883,
+    "populationAfSource": "dbSNP rs480141 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8105,6 +8435,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8129,7 +8460,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.822573,
+    "populationAfSource": "dbSNP rs485748 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8154,7 +8486,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808997,
+    "populationAfSource": "dbSNP rs485843 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8179,7 +8512,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808274,
+    "populationAfSource": "dbSNP rs488708 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8204,7 +8538,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808182,
+    "populationAfSource": "dbSNP rs646204 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8229,7 +8564,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808061,
+    "populationAfSource": "dbSNP rs488761 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8254,7 +8590,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.808563,
+    "populationAfSource": "dbSNP rs511458 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8279,7 +8616,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.768003,
+    "populationAfSource": "dbSNP rs647518 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8304,7 +8642,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809354,
+    "populationAfSource": "dbSNP rs512532 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8329,7 +8668,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.868559,
+    "populationAfSource": "dbSNP rs514359 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8354,7 +8694,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810034,
+    "populationAfSource": "dbSNP rs2207848 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8379,7 +8720,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.331803,
+    "populationAfSource": "dbSNP rs4813912 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8404,7 +8746,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.264936,
+    "populationAfSource": "dbSNP rs661425 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8429,7 +8772,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.815584,
+    "populationAfSource": "dbSNP rs661448 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8454,7 +8798,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.331502,
+    "populationAfSource": "dbSNP rs661462 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8479,7 +8824,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.810173,
+    "populationAfSource": "dbSNP rs542838 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8504,7 +8850,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809,
+    "populationAfSource": "dbSNP rs662860 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8529,7 +8876,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809565,
+    "populationAfSource": "dbSNP rs663250 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8554,7 +8902,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.809623,
+    "populationAfSource": "dbSNP rs545461 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8579,7 +8928,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.868644,
+    "populationAfSource": "dbSNP rs545523 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8604,7 +8954,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.331445,
+    "populationAfSource": "dbSNP rs663704 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8629,7 +8980,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.331594,
+    "populationAfSource": "dbSNP rs547259 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8654,7 +9006,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.01978,
+    "populationAfSource": "dbSNP rs185724405 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8679,7 +9032,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.322363,
+    "populationAfSource": "dbSNP rs677546 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8704,7 +9058,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.280611,
+    "populationAfSource": "dbSNP rs112361869 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8729,7 +9084,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.331396,
+    "populationAfSource": "dbSNP rs574803 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8754,7 +9110,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.320611,
+    "populationAfSource": "dbSNP rs35368370 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8779,7 +9136,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.321252,
+    "populationAfSource": "dbSNP rs34442770 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8804,7 +9162,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.321781,
+    "populationAfSource": "dbSNP rs578383 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8829,7 +9188,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.322005,
+    "populationAfSource": "dbSNP rs579300 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8854,7 +9214,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.826124,
+    "populationAfSource": "dbSNP rs491860 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8879,7 +9240,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.334904,
+    "populationAfSource": "dbSNP rs522172 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8904,7 +9266,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.351222,
+    "populationAfSource": "dbSNP rs598563 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8929,7 +9292,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.322192,
+    "populationAfSource": "dbSNP rs525835 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8954,7 +9318,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.326428,
+    "populationAfSource": "dbSNP rs526650 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -8979,7 +9344,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.322093,
+    "populationAfSource": "dbSNP rs600407 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9004,7 +9370,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.140893,
+    "populationAfSource": "dbSNP rs33912486 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9029,7 +9396,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.321801,
+    "populationAfSource": "dbSNP rs2207849 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9053,6 +9421,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9077,7 +9446,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.255498,
+    "populationAfSource": "dbSNP rs555185 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9102,7 +9472,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.170396,
+    "populationAfSource": "dbSNP rs509110 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9127,7 +9498,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.276014,
+    "populationAfSource": "dbSNP rs510734 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9152,7 +9524,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.853707,
+    "populationAfSource": "dbSNP rs510915 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9177,7 +9550,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.848254,
+    "populationAfSource": "dbSNP rs644028 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9202,7 +9576,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.82535,
+    "populationAfSource": "dbSNP rs33960705 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9227,7 +9602,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.367683,
+    "populationAfSource": "dbSNP rs485717 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9252,7 +9628,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.84536,
+    "populationAfSource": "dbSNP rs489343 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9277,7 +9654,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.84544,
+    "populationAfSource": "dbSNP rs489361 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9302,7 +9680,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.844593,
+    "populationAfSource": "dbSNP rs491244 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9327,7 +9706,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.296308,
+    "populationAfSource": "dbSNP rs643703 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9352,7 +9732,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.829417,
+    "populationAfSource": "dbSNP rs521258 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9377,7 +9758,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.449458,
+    "populationAfSource": "dbSNP rs547042 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9402,7 +9784,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.34336,
+    "populationAfSource": "dbSNP rs1158389 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9427,7 +9810,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.756059,
+    "populationAfSource": "dbSNP rs552717 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9452,7 +9836,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.858023,
+    "populationAfSource": "dbSNP rs5840359 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9477,7 +9862,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.33039,
+    "populationAfSource": "dbSNP rs686863 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9502,7 +9888,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.58483,
+    "populationAfSource": "dbSNP rs6032801 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9527,7 +9914,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.585128,
+    "populationAfSource": "dbSNP rs6032802 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9552,7 +9940,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.112621,
+    "populationAfSource": "dbSNP rs35028612 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9576,6 +9965,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9600,7 +9990,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.117073,
+    "populationAfSource": "dbSNP rs67492223 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9625,7 +10016,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.627043,
+    "populationAfSource": "dbSNP rs6039732 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9650,7 +10042,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.111021,
+    "populationAfSource": "dbSNP rs67140982 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9675,7 +10068,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.089528,
+    "populationAfSource": "dbSNP rs66609442 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9700,7 +10094,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.116963,
+    "populationAfSource": "dbSNP rs66463904 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9725,7 +10120,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.399675,
+    "populationAfSource": "dbSNP rs2144568 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9750,7 +10146,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.340431,
+    "populationAfSource": "dbSNP rs9679846 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9775,7 +10172,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.365716,
+    "populationAfSource": "dbSNP rs9679842 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9800,7 +10198,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.09028,
+    "populationAfSource": "dbSNP rs35334318 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9825,7 +10224,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.104413,
+    "populationAfSource": "dbSNP rs35907700 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9850,7 +10250,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.377796,
+    "populationAfSource": "dbSNP rs35506623 (1000Genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9875,7 +10276,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.088041,
+    "populationAfSource": "dbSNP rs35809183 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9900,7 +10302,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.330538,
+    "populationAfSource": "dbSNP rs2210583 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9925,7 +10328,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.666188,
+    "populationAfSource": "dbSNP rs2210584 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9950,7 +10354,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.088749,
+    "populationAfSource": "dbSNP rs35373415 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -9975,7 +10380,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.664051,
+    "populationAfSource": "dbSNP rs2210585 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10000,7 +10406,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.630297,
+    "populationAfSource": "dbSNP rs1010772 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10026,6 +10433,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10049,6 +10457,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10072,6 +10481,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10096,7 +10506,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.221764,
+    "populationAfSource": "dbSNP rs62185201 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10121,7 +10532,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00051,
+    "populationAfSource": "dbSNP rs755282462 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10146,7 +10558,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.00148,
+    "populationAfSource": "dbSNP rs28538820 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10171,7 +10584,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.762274,
+    "populationAfSource": "dbSNP rs1537468 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10196,7 +10610,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.676829,
+    "populationAfSource": "dbSNP rs6077668 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10221,7 +10636,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.244902,
+    "populationAfSource": "dbSNP rs6077669 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10246,7 +10662,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.11168,
+    "populationAfSource": "dbSNP rs34753406 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10271,7 +10688,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.245469,
+    "populationAfSource": "dbSNP rs13040658 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10297,6 +10715,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10321,7 +10740,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.227541,
+    "populationAfSource": "dbSNP rs6104556 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10347,6 +10767,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10372,6 +10793,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10396,7 +10818,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.29473,
+    "populationAfSource": "dbSNP rs6108426 (1000Genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10420,6 +10843,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10445,6 +10869,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10469,7 +10894,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.16552,
+    "populationAfSource": "dbSNP rs1355752376 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10494,7 +10920,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.02298,
+    "populationAfSource": "dbSNP rs1334810455 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10518,6 +10945,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10541,6 +10969,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10564,6 +10993,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10588,7 +11018,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.724873,
+    "populationAfSource": "dbSNP rs6032817 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10614,6 +11045,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10637,6 +11069,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10661,7 +11094,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.340349,
+    "populationAfSource": "dbSNP rs6133822 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10686,7 +11120,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.657069,
+    "populationAfSource": "dbSNP rs6133823 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10711,7 +11146,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.346943,
+    "populationAfSource": "dbSNP rs10485739 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10736,7 +11172,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.333333,
+    "populationAfSource": "dbSNP rs56885915 (GnomAD_exomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10761,7 +11198,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.346016,
+    "populationAfSource": "dbSNP rs1999552 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10787,6 +11225,7 @@
     "siftPrediction": null,
     "polyphenPrediction": null,
     "populationAf": null,
+    "populationAfSource": null,
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10811,7 +11250,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.385009,
+    "populationAfSource": "dbSNP rs883381 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10836,7 +11276,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.637718,
+    "populationAfSource": "dbSNP rs883382 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10861,7 +11302,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.339479,
+    "populationAfSource": "dbSNP rs944873 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10886,7 +11328,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.750852,
+    "populationAfSource": "dbSNP rs1970134 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10911,7 +11354,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.485336,
+    "populationAfSource": "dbSNP rs2327262 (ALFA)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10936,7 +11380,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.000108,
+    "populationAfSource": "dbSNP rs73075408 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10961,7 +11406,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.404915,
+    "populationAfSource": "dbSNP rs2225631 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -10986,7 +11432,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.374011,
+    "populationAfSource": "dbSNP rs4813919 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11011,7 +11458,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.730934,
+    "populationAfSource": "dbSNP rs6039758 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11036,7 +11484,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.405058,
+    "populationAfSource": "dbSNP rs2210581 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11061,7 +11510,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.468427,
+    "populationAfSource": "dbSNP rs33987087 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11086,7 +11536,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.541157,
+    "populationAfSource": "dbSNP rs2026537 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11111,7 +11562,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.403559,
+    "populationAfSource": "dbSNP rs11087007 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11136,7 +11588,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.477127,
+    "populationAfSource": "dbSNP rs2026538 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11161,7 +11614,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.451922,
+    "populationAfSource": "dbSNP rs6032821 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11186,7 +11640,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.399174,
+    "populationAfSource": "dbSNP rs6108441 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11211,7 +11666,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.406064,
+    "populationAfSource": "dbSNP rs6133831 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11236,7 +11692,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.405121,
+    "populationAfSource": "dbSNP rs2225632 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11261,7 +11718,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.540527,
+    "populationAfSource": "dbSNP rs2225633 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11286,7 +11744,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.547709,
+    "populationAfSource": "dbSNP rs2210582 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11311,7 +11770,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.399234,
+    "populationAfSource": "dbSNP rs6133832 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11336,7 +11796,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.468185,
+    "populationAfSource": "dbSNP rs2225634 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11361,7 +11822,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.469682,
+    "populationAfSource": "dbSNP rs6032822 (TOPMED)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11386,7 +11848,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.401868,
+    "populationAfSource": "dbSNP rs1889188 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,
@@ -11411,7 +11874,8 @@
     "hgvsp": null,
     "siftPrediction": null,
     "polyphenPrediction": null,
-    "populationAf": null,
+    "populationAf": 0.542828,
+    "populationAfSource": "dbSNP rs6039759 (GnomAD_genomes)",
     "clinvar": {
       "source": "none",
       "exactMatch": false,

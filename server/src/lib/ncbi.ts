@@ -1,4 +1,5 @@
 import { config } from "./config.js";
+import { parseGlobalMafs, type DbsnpSummary, type RefsnpAlleleObservation } from "./population-frequency.js";
 
 const EUTILS_BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils";
 
@@ -204,4 +205,77 @@ export async function clinvarLookupByCoordinate(
     if (exact.length > 0) return { records: exact, exactMatch: true };
   }
   return { records: candidates, exactMatch: false };
+}
+
+/**
+ * Batch-fetches dbSNP summaries (population frequencies + SPDI alleles) for
+ * a list of rsIDs. One esummary call per 200 IDs, so a whole sample's worth
+ * of rsIDs costs a handful of requests rather than one per variant.
+ *
+ * Merged/withdrawn rsIDs simply come back without a usable record and are
+ * absent from the returned map — callers treat that as "frequency unknown".
+ */
+export async function dbsnpSummariesByRsId(rsIds: string[]): Promise<Map<string, DbsnpSummary>> {
+  const uids = [...new Set(rsIds.map((id) => id.replace(/^rs/i, "")).filter((id) => /^\d+$/.test(id)))];
+  const out = new Map<string, DbsnpSummary>();
+  const BATCH = 200;
+  for (let i = 0; i < uids.length; i += BATCH) {
+    const batch = uids.slice(i, i + BATCH);
+    const data = await fetchJson<EsummaryResponse>("esummary.fcgi", { db: "snp", id: batch.join(",") });
+    for (const uid of data.result?.uids ?? []) {
+      const doc = data.result[uid];
+      if (!doc || doc.error) continue;
+      const rsId = `rs${uid}`;
+      out.set(rsId, {
+        rsId,
+        spdi: typeof doc.spdi === "string" && doc.spdi ? doc.spdi.split(",") : [],
+        globalMafs: parseGlobalMafs(doc.global_mafs),
+      });
+    }
+  }
+  return out;
+}
+
+const VARIATION_BASE = "https://api.ncbi.nlm.nih.gov/variation/v0";
+// NCBI Variation Services is a separate service from E-utilities with a
+// stricter documented limit (1 request/second), so it gets its own throttle.
+let lastVariationRequestAt = 0;
+
+/**
+ * Per-allele frequency counts for one rsID from NCBI Variation Services.
+ * Used as a fallback for variants whose esummary global_mafs couldn't be
+ * attributed to their exact alt allele (see population-frequency.ts).
+ * Returns [] for merged/withdrawn rsIDs or on a non-retryable error, which
+ * callers treat as "frequency unknown".
+ */
+export async function refsnpAlleleObservations(rsId: string): Promise<RefsnpAlleleObservation[]> {
+  const id = rsId.replace(/^rs/i, "");
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const wait = lastVariationRequestAt + 1050 - Date.now();
+    if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+    lastVariationRequestAt = Date.now();
+    const res = await fetch(`${VARIATION_BASE}/refsnp/${id}`);
+    if (res.status === 429 || res.status >= 500) {
+      await new Promise((r) => setTimeout(r, 1000 * 2 ** attempt));
+      continue;
+    }
+    if (!res.ok) return [];
+    const doc: any = await res.json();
+    const out: RefsnpAlleleObservation[] = [];
+    for (const ann of doc.primary_snapshot_data?.allele_annotations ?? []) {
+      for (const f of ann.frequency ?? []) {
+        const obs = f.observation;
+        if (!obs || typeof f.allele_count !== "number" || typeof f.total_count !== "number") continue;
+        out.push({
+          study: f.study_name,
+          del: obs.deleted_sequence ?? "",
+          ins: obs.inserted_sequence ?? "",
+          alleleCount: f.allele_count,
+          totalCount: f.total_count,
+        });
+      }
+    }
+    return out;
+  }
+  throw new Error(`NCBI Variation Services refsnp/${id} failed: exceeded retries`);
 }

@@ -19,6 +19,12 @@ const OUTPUT = path.join(config.projectRoot, "data/annotated/draft-report.json")
  */
 function isSignificant(v: ClassifiedVariant): boolean {
   if (v.classification.source === "clinvar") return true;
+  // A scorer-only Benign/Likely Benign call (e.g. a common intronic SNP that
+  // fires BA1-like) is "high confidence" but not reportable — labs don't
+  // write up benign polymorphisms one by one. Without this, adding real
+  // population frequencies turned hundreds of common SNPs "significant".
+  const scorerBenign = v.classification.tier === "Benign" || v.classification.tier === "Likely Benign";
+  if (scorerBenign && v.impact !== "HIGH") return false;
   if (v.classification.confidence !== "low") return true;
   if (v.impact === "HIGH" || v.impact === "MODERATE") return true;
   return false;
@@ -58,8 +64,10 @@ async function main() {
   }
 
   const restByConsequence: Record<string, number> = {};
+  const restByTier: Record<string, number> = {};
   for (const v of rest) {
     restByConsequence[v.consequence] = (restByConsequence[v.consequence] ?? 0) + 1;
+    restByTier[v.classification.tier] = (restByTier[v.classification.tier] ?? 0) + 1;
   }
 
   const report = {
@@ -75,6 +83,7 @@ async function main() {
       count: rest.length,
       note: "Remaining variants were not individually drafted — low-confidence, low/modifier-impact calls a real report also wouldn't discuss variant-by-variant. Counted here for completeness, not hidden.",
       byConsequence: restByConsequence,
+      byTier: restByTier,
     },
   };
 

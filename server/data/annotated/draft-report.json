@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-09-18T15:53:50.935Z",
+  "generatedAt": "2026-12-10T11:20:13.509Z",
   "status": "pending_review",
   "disclaimer": "This report is an AI-assisted DRAFT using a simplified, non-clinical-grade scoring system. It is not a validated clinical result and must not inform medical decisions until a qualified human reviewer explicitly approves it.",
   "totalVariantsReviewed": 464,
-  "significantVariantCount": 39,
+  "significantVariantCount": 40,
   "drafts": [
     {
       "chrom": "chr20",
@@ -31,7 +31,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant in the PARAL1 gene is located in a non-coding region (an intron_variant), meaning it is not expected to alter protein function [2]. This variant is completely absent from all known variant databases, so there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this variant is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The PARAL1 variant, located at chr20:10005839 within an intron (a non-coding region between gene parts), is not expected to alter protein function [2] and has no population frequency data in any known variant database [1]. This is a draft classification of a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. Because this is a preliminary explanation pending review by a human clinical reviewer, nothing written here is final, and it does not constitute a diagnosis or treatment recommendation.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -61,7 +61,7 @@
           "url": null
         }
       ],
-      "summary": "This draft report describes a non-coding variant located in a transcript exon of the PARAL1 gene on chromosome 20, which is not expected to alter protein function [2]. The variant is entirely absent from all known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment, this is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The variant is a deletion and insertion of 16 base pairs located on chromosome 20 at position 10009223 in a non-coding region of the PARAL1 gene [1, 2]. Current evidence indicates this downstream change is not expected to alter protein function, and it is completely absent from any known variant databases [1, 2]. This draft classification is a Variant of Uncertain Significance with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -91,7 +91,7 @@
           "url": null
         }
       ],
-      "summary": "This draft report describes a genetic variant in the ANKEF1 gene located in a non-coding region of the DNA, meaning it is not expected to alter protein function [2]. This variant is completely absent from all known variant databases, meaning there is no population frequency data available at all [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this variant is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The variant found in the ANKEF1 gene is a duplication located in an intron, which is a non-coding region of the transcript that is not expected to alter protein function [2]. This variant is completely absent from all known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -121,7 +121,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary draft classifies the ANKEF1 genetic variant at chr20:10018406 as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system, not a real ACMG assessment or ClinVar. The variant is a duplication located in a non-coding region of the transcript (intron variant) and is not expected to alter protein function [2]. Additionally, this variant has not been found in any known variant database, meaning there is no population frequency data available at all [1].",
+      "summary": "The variant ANKEF1 ENST00000437504.1:n.395-24712dup is located in an intron, which is a non-coding region of the gene, and this type of change is not expected to alter protein function [2]. This variant is not found in any known variant database, meaning there is no population frequency data available [1]. It has been assigned a draft classification tier of a Variant of Unknown Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -151,7 +151,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary draft describes the ANKEF1 gene variant ENST00000437504.1:n.395-22332_395-22328dup, which is located in a non-coding region as an intron variant (a change in the DNA sequence within a non-coding section of a gene) and is not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This draft report evaluates a genetic variant in the ANKEF1 gene located in a non-coding region (an intron variant and non-coding transcript variant) [2]. The available evidence shows this change is not expected to alter protein function [2], and it has not been found in any known variant database [1]. This preliminary classification tier is a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -181,7 +181,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary draft classifies the SNAP25-AS1 gene variant as a Variant of Uncertain Significance (VUS) with medium confidence, based on a simplified scoring system rather than a standard clinical assessment [1, 2]. The variant is an intronic change that is completely absent from known variant databases, meaning there is no population frequency data available [1]. Additionally, its expected downstream consequence is not anticipated to alter protein function [2]. Because the evidence is very limited, this remains a pending-review draft and not a clinical diagnosis [1, 2].",
+      "summary": "This preliminary draft classifies the SNAP25-AS1 gene variant at chr20:10021811 as a Variant of Uncertain Significance with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The variant is an intronic change and downstream gene variant that is not expected to alter protein function [2]. Furthermore, it has not been found in any known variant database, meaning there is no population frequency data available at all [1].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -211,7 +211,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary report discusses the SNAP25-AS1 gene variant located at chr20:10023575, which involves a non_coding_transcript_exon_variant [1]. The available evidence shows that this variant is not found in any known variant database and lacks population frequency data [1], and its downstream_gene_variant consequence is not expected to alter protein function [2]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary draft classifies the SNAP25-AS1 gene variant as a Variant of Uncertain Significance (VUS) with medium confidence, based on a simplified scoring system rather than a standard clinical assessment. The variant involves a non-coding transcript exon change at chr20:10023575 and is completely absent from all known variant databases [1]. Furthermore, its downstream gene variant consequence is not expected to alter protein function [2].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -241,7 +241,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.362-734dup in the SNAP25-AS1 gene is located in an intron and non-coding transcript, which is not expected to alter protein function [2]. This variant is completely absent from any known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is a draft classification of Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The variant ENST00000421143.7:n.362-734dup in the SNAP25-AS1 gene is located in a non-coding region and is absent from all known variant databases [1]. The expected consequence of this variant is not expected to alter protein function [2]. This draft classification is a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -271,7 +271,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.362-1463dup in the SNAP25-AS1 gene is located in a non-coding region, meaning it is an intron variant and non-coding transcript variant not expected to alter protein function [2]. This variant is not found in any known variant database, so there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary draft classifies the gene variant ENST00000421143.7:n.362-1463dup in SNAP25-AS1 as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The variant is a duplication located in an intron and non-coding transcript, which means it is not expected to alter protein function [2]. Additionally, it has not been found in any known variant database and lacks population frequency data entirely [1].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -301,7 +301,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.362-1626dup is located in the non-coding transcript SNAP25-AS1 [1, 2]. Current evidence shows that this variant type is not expected to alter protein function [2] and has not been found in any known variant database [1]. This preliminary classification is a Variant of Unknown Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "The variant ENST00000421143.7:n.362-1626dup is located in an intron and non-coding transcript, which means it is not expected to alter protein function [2]. This variant is not found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, it is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -331,7 +331,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.362-2547_362-2546insTT is located in an intron, which is a non-coding region of the gene, and this change is not expected to alter protein function [2]. This variant is completely absent from all known variant databases, meaning there is no population frequency data available for it [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this variant is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.362-2547_362-2546insTT) is an intron variant located in a non-coding transcript, meaning it is not expected to alter protein function [2]. This variant has not been found in any known variant database and lacks population frequency data [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Unknown Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -361,7 +361,7 @@
           "url": null
         }
       ],
-      "summary": "The SNAP25-AS1 gene variant ENST00000421143.7:n.362-2580_362-2579insCCTCCC is located in a non-coding region (an intron_variant, which is a change in the DNA sequence that sits outside the protein-coding parts of a gene) [2]. Current evidence shows this variant is completely absent from any known variant databases, meaning there is no population frequency data available at all [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The genetic variant in the SNAP25-AS1 gene is an intron variant, which means it is located in a non-coding part of the transcript and is not expected to alter protein function [2]. This variant is completely absent from any known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this variant is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -391,37 +391,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant ENST00000421143.7:n.362-3241dup in the SNAP25-AS1 gene is an intron variant [2], which means it is located in a non-coding region and is not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this variant is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
-      "citationCoverageWarning": false,
-      "status": "ai_drafted_pending_review"
-    },
-    {
-      "chrom": "chr20",
-      "pos": 10031984,
-      "gene": "ANKEF1",
-      "hgvsc": null,
-      "hgvsp": null,
-      "consequence": "intron_variant",
-      "tier": "VUS",
-      "classificationSource": "simplified-scorer",
-      "confidence": "medium",
-      "citations": [
-        {
-          "index": 1,
-          "kind": "scoring-evidence",
-          "label": "PM2-like (simplified scoring signal)",
-          "description": "Not found in any known variant database (no population frequency data at all)",
-          "url": null
-        },
-        {
-          "index": 2,
-          "kind": "scoring-evidence",
-          "label": "BP7-like (simplified scoring signal)",
-          "description": "Consequence (upstream_gene_variant) is not expected to alter protein function",
-          "url": null
-        }
-      ],
-      "summary": "This preliminary draft classifies the ANKEF1 gene variant (-/G intron variant at chr20:10031984) as a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The variant is not found in any known variant database, meaning there is no population frequency data at all [1]. Additionally, its predicted consequence as an upstream gene variant is not expected to alter protein function [2].",
+      "summary": "The variant ENST00000421143.7:n.362-3241dup in the SNAP25-AS1 gene is located within an intron (an intervening non-coding region of a gene) and is not expected to alter protein function [2]. This variant is not found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -451,7 +421,37 @@
           "url": null
         }
       ],
-      "summary": "This preliminary report describes a variant in the ANKEF1 gene located at chromosome 20 position 10034343, which involves a deletion and insertion of AT in an intron, meaning a non-coding region of DNA [2]. The variant is completely absent from all known databases with no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This draft report describes an ANKEF1 gene variant that is an intron variant, which is a change in the non-coding region between genes [2]. Current evidence shows that this consequence is not expected to alter protein function [2], and it has not been found in any known variant database [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "citationCoverageWarning": false,
+      "status": "ai_drafted_pending_review"
+    },
+    {
+      "chrom": "chr20",
+      "pos": 10043459,
+      "gene": "ANKEF1",
+      "hgvsc": "ENST00000378392.6:c.546+138C>T",
+      "hgvsp": null,
+      "consequence": "3_prime_UTR_variant",
+      "tier": "VUS",
+      "classificationSource": "simplified-scorer",
+      "confidence": "medium",
+      "citations": [
+        {
+          "index": 1,
+          "kind": "scoring-evidence",
+          "label": "PM2-like (simplified scoring signal)",
+          "description": "Absent or extremely rare in population frequency data [dbSNP rs73069599 (GnomAD_genomes)]",
+          "url": null
+        },
+        {
+          "index": 2,
+          "kind": "scoring-evidence",
+          "label": "BP7-like (simplified scoring signal)",
+          "description": "Consequence (intron_variant) is not expected to alter protein function",
+          "url": null
+        }
+      ],
+      "summary": "The variant ANKEF1 c.546+138C>T is located in an intron (a non-coding region between sections of a gene) and is not expected to alter protein function [2]. Population frequency data shows this variant is absent or extremely rare [1]. This preliminary draft is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -481,7 +481,7 @@
           "url": null
         }
       ],
-      "summary": "The ANKEF1 variant ENST00000378392.6:c.820+892_820+893insGTTA is located in the 3_prime_UTR_variant region and is not found in any known variant database, meaning there is no population frequency data at all [1]. Current evidence indicates that its consequence, classified as an intron_variant, is not expected to alter protein function [2]. This preliminary draft classification tier is a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "This preliminary draft classifies the ANKEF1 variant (c.820+892_820+893insGTTA) as a Variant of Uncertain Significance (VUS) with medium confidence, based on a simplified and non-clinical-grade scoring system rather than a standard clinical assessment. The variant is located in the 3' UTR and is not found in any known variant database, meaning there is no population frequency data available [1]. Furthermore, its consequence as an intron variant is not expected to alter protein function [2].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -511,30 +511,7 @@
           "url": null
         }
       ],
-      "summary": "The ANKEF1 gene variant c.821-1151_821-1150dup is located in an intron, which is a non-coding region of DNA not expected to alter protein function [2]. This variant is completely absent from all known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Unknown Significance (VUS) with medium confidence.",
-      "citationCoverageWarning": false,
-      "status": "ai_drafted_pending_review"
-    },
-    {
-      "chrom": "chr20",
-      "pos": 10049540,
-      "gene": "ANKEF1",
-      "hgvsc": "ENST00000378392.6:c.971T>A",
-      "hgvsp": "ENSP00000367644.1:p.Leu324Gln",
-      "consequence": "missense_variant",
-      "tier": "VUS",
-      "classificationSource": "simplified-scorer",
-      "confidence": "low",
-      "citations": [
-        {
-          "index": 1,
-          "kind": "scoring-evidence",
-          "label": "BP4-like (simplified scoring signal)",
-          "description": "Both SIFT (tolerated) and PolyPhen (benign) predict a benign effect",
-          "url": null
-        }
-      ],
-      "summary": "The genetic variant ANKEF1 c.971T>A is a missense change located at chromosome 20 position 10049540 [1]. Current computational tools, specifically SIFT and PolyPhen, both predict a benign effect [1]. This draft classification is a Variant of Uncertain Significance (VUS) with low confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar [1].",
+      "summary": "This preliminary draft evaluates the ANKEF1 variant c.821-1151_821-1150dup located in an intron, which is a non-coding region of DNA not expected to alter protein function [2]. This variant has not been found in any known variant database and lacks population frequency data [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -564,7 +541,7 @@
           "url": null
         }
       ],
-      "summary": "The ANKEF1 gene variant c.1643+395dup is an intron variant, which means it is located in a non-coding section of the gene and is not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The variant c.1643+395dup in the ANKEF1 gene is located in an intron (a non-coding region between parts of a gene), meaning this change is not expected to alter protein function [2]. This variant has not been found in any known variant database, so there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -594,7 +571,7 @@
           "url": null
         }
       ],
-      "summary": "The ANKEF1 gene variant c.*814_*817dup is located in the 3_prime_UTR_variant region, which is a part of the transcript not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is currently considered a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary draft classifies the ANKEF1 gene variant (c.*814_*817dup) located in the 3_prime_UTR_variant region as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The evidence shows that this variant is not found in any known variant database, meaning there is no population frequency data available [1]. Additionally, this type of 3_prime_UTR_variant change is not expected to alter protein function [2].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -624,7 +601,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ANKEF1 c.*871_*878dup is a 3_prime_UTR_variant located in the non-coding regulatory region at the end of the gene [2]. Currently, this variant has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence, and the specific consequence is not expected to alter protein function [2].",
+      "summary": "This is a preliminary draft for review, generated using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The ANKEF1 variant (ENST00000378392.6:c.*871_*878dup) is a 3_prime_UTR_variant located in the gene's untranslated region, and this consequence is not expected to alter protein function [2]. Furthermore, it has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on this limited data, the current draft classification tier is a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -654,7 +631,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary draft report evaluates an intronic variant in the ANKEF1 gene, meaning it is located in a non-coding region and is not expected to alter protein function [2]. This genetic change has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this variant is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This draft report describes an intron_variant (a genetic change in the non-coding region between genes) in the ANKEF1 gene at chrchr20:10060125, which is not found in any known variant database [1]. The downstream_gene_variant consequence is not expected to alter protein function [2]. This preliminary classification is a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -684,7 +661,7 @@
           "url": null
         }
       ],
-      "summary": "This draft report describes an insertion variant, -/TATG, located in an intron (a non-coding region of DNA) of the ANKEF1 gene [1, 2]. Current evidence indicates this downstream gene variant is not expected to alter protein function [2], and it has not been found in any known variant database [1]. This preliminary classification is a Variant of Uncertain Significance (VUS) with medium confidence, determined using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "This draft report describes an intron_variant (a genetic change in the non-coding region between genes) in ANKEF1 at chr20:10061054 involving a -/TATG insertion, which is not expected to alter protein function [2]. This variant is not found in any known variant database, meaning there is no population frequency data at all [1]. It is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -714,7 +691,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant ENST00000421143.7:n.361+13995dup in the SNAP25-AS1 gene is an intron variant, which means it is located in a non-coding part of the transcript and is not expected to alter protein function [2]. This variant is completely absent from any known variant databases, meaning there is no population frequency data available for it [1]. Based on a simplified, non-clinical-grade scoring system—rather than a real ACMG assessment or ClinVar—this is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary report evaluates the SNAP25-AS1 variant ENST00000421143.7:n.361+13995dup, located in an intron, which is a non-coding region of DNA not expected to alter protein function [2]. The variant is classified as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. Furthermore, this genetic change is completely absent from any known variant databases, meaning there is no population frequency data available at all [1].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -744,7 +721,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-2780_253-2779dup, located in an intron) is an intron variant and non_coding_transcript_variant, meaning it is found in a non-coding region and is not expected to alter protein function [2]. This variant is completely absent from any known variant database, meaning there is no population frequency data available at all [1]. Based on a simplified, non-clinical-grade scoring system (not a real ACMG assessment or ClinVar), this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The variant ENST00000421143.7:n.253-2780_253-2779dup in the SNAP25-AS1 gene is located in an intron, which is a non-coding region, and this consequence is not expected to alter protein function [2]. This variant is not found in any known variant database, meaning there is no population frequency data at all [1]. It is currently assigned a draft classification tier of a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system, not a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -774,7 +751,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary draft classifies the gene variant ENST00000421143.7:n.253-3929_253-3927dup in SNAP25-AS1 as a Variant of Uncertain Significance with medium confidence based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The variant is located in an intron, meaning it is a non-coding region, and its consequence as an intron and non_coding_transcript_variant is not expected to alter protein function [2]. Additionally, this variant was not found in any known variant database, meaning there is no population frequency data available at all [1].",
+      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-3929_253-3927dup) is located in an intron, which is a non-coding region, and is not expected to alter protein function [2]. This variant is completely absent from any known variant databases, meaning there is no population frequency data available [1]. It has been assigned a draft classification tier of a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -804,7 +781,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.253-12062_253-12060dup in the SNAP25-AS1 gene is an intron variant, which is located in a non-coding part of the transcript [2] and has not been found in any known variant database [1]. The available evidence shows that this consequence is not expected to alter protein function [2]. This draft classification is a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-12062_253-12060dup, intron_variant) is located in a non-coding region and has not been found in any known variant database [1]. The available evidence indicates that this type of variant, being an intron variant and a non-coding transcript variant, is not expected to alter protein function [2]. This draft classification is a Variant of Uncertain Significance (VUS) with medium confidence, derived from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -834,7 +811,37 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.253-13319A>T is an intron variant located within a non-coding transcript of the SNAP25-AS1 gene on chromosome 20 [2]. This change is not expected to alter protein function [2], and it has not been found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary draft classifies the gene variant ENST00000421143.7:n.253-13319A>T, located in an intron (a non-coding region of DNA), as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment [1, 2]. The variant is absent from all known variant databases with no population frequency data available [1]. Furthermore, its consequence as an intron and non-coding transcript variant is not expected to alter protein function [2]. This explanation is pending human review and is not a diagnosis.",
+      "citationCoverageWarning": false,
+      "status": "ai_drafted_pending_review"
+    },
+    {
+      "chrom": "chr20",
+      "pos": 10117997,
+      "gene": "SNAP25-AS1",
+      "hgvsc": "ENST00000421143.7:n.253-13603A>T",
+      "hgvsp": null,
+      "consequence": "intron_variant",
+      "tier": "VUS",
+      "classificationSource": "simplified-scorer",
+      "confidence": "medium",
+      "citations": [
+        {
+          "index": 1,
+          "kind": "scoring-evidence",
+          "label": "PM2-like (simplified scoring signal)",
+          "description": "Absent or extremely rare in population frequency data [dbSNP rs1299418093 (ALFA)]",
+          "url": null
+        },
+        {
+          "index": 2,
+          "kind": "scoring-evidence",
+          "label": "BP7-like (simplified scoring signal)",
+          "description": "Consequence (intron_variant, non_coding_transcript_variant) is not expected to alter protein function",
+          "url": null
+        }
+      ],
+      "summary": "This draft report describes the variant ENST00000421143.7:n.253-13603A>T located within an intron of the SNAP25-AS1 gene [2]. Evidence shows that this variant is absent or extremely rare in population frequency data [1], but its non-coding intronic consequence is not expected to alter protein function [2]. This preliminary classification comes from a simplified, non-clinical-grade scoring system rather than a real ACMG assessment, resulting in a provisional Variant of Uncertain Significance (VUS) tier with medium confidence that requires human review.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -864,7 +871,7 @@
           "url": null
         }
       ],
-      "summary": "The variant is a deletion located in a non-coding region of the SNAP25-AS1 gene (an intron variant) and is completely absent from known variant databases [1, 2]. Because this type of genetic change is not expected to alter protein function, the current evidence is very limited [2]. This draft has been assigned a Variant of Uncertain Significance (VUS) tier with medium confidence based on a simplified, non-clinical-grade scoring system rather than a real clinical assessment.",
+      "summary": "This preliminary draft classifies the variant on the SNAP25-AS1 gene (intron_variant, meaning it is located in a non-coding region of the transcript) as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a standard ACMG assessment [1, 2]. The variant is completely absent from any known variant databases with no population frequency data available [1]. Furthermore, current evidence indicates that this consequence is not expected to alter protein function [2].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -894,7 +901,7 @@
           "url": null
         }
       ],
-      "summary": "This preliminary report evaluates the SNAP25-AS1 variant (ENST00000421143.7:n.253-14077_253-14070dup) located in an intron region, which means it sits within a non-coding portion of the transcript [2]. The available evidence shows that this variant is not found in any known variant database and lacks population frequency data [1], and its specific consequence as an intron variant is not expected to alter protein function [2]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary draft classifies the SNAP25-AS1 gene variant (ENST00000421143.7:n.253-14077_253-14070dup) as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar. The variant is an intron variant located in a non-coding transcript [2], meaning it is not expected to alter protein function [2]. Additionally, this genetic change has not been found in any known variant database, so there is no population frequency data available [1]. Every word in this draft is pending human clinical review and nothing here is final.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -924,7 +931,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-22291_253-22290dup) is located in an intron, which is a non-coding region of DNA, and is not expected to alter protein function [2]. This variant has not been found in any known variant database and lacks any population frequency data [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This draft report describes a variant located in an intron (a non-coding region of DNA) of the SNAP25-AS1 gene [2]. Current evidence shows this variant is not found in any known variant database, meaning there is no population frequency data available [1], and the change is not expected to alter protein function [2]. This preliminary classification is a Variant of Understanding/Significance (VUS) with medium confidence, determined using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -954,7 +961,7 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.253-35166_253-35165insTTGTGGCCT is located in an intron, which is a non-coding region of the gene, and this consequence is not expected to alter protein function [2]. This change is completely absent from any known variant database, meaning there is no population frequency data available [1]. It is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence, based on a simplified and non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "This preliminary draft describes a genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-35166_253-35165insTTGTGGCCT) located within an intron, which is a non-coding region of DNA not expected to alter protein function [2]. The variant is entirely absent from any known variant databases, meaning there is currently no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -984,7 +991,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-45266_253-45265dup) is located within an intron, which is a non-coding region of DNA not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. It is currently placed in a Variant of Uncertain Significance (VUS) tier with medium confidence based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "The variant ENST00000421143.7:n.253-45266_253-45265dup is located within an intron (a non-coding region of the gene) on chromosome 20 and is not expected to alter protein function [2]. This change is not found in any known variant database, meaning there is no population frequency data available at all [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -1014,7 +1021,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.253-45305_253-45304dup) is located in an intron, which is a non-coding region of the transcript, and is not expected to alter protein function [2]. This variant is not found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary draft classifies the gene variant ENST00000421143.7:n.253-45305_253-45304dup located in an intron, meaning a non-coding region of the transcript, as a Variant of Uncertain Significance (VUS) with medium confidence using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar [2]. The variant is completely absent from any known variant database, meaning there is no population frequency data available [1]. Furthermore, its expected consequence as an intron and non-coding transcript variant is not predicted to alter protein function [2].",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -1044,7 +1051,7 @@
           "url": null
         }
       ],
-      "summary": "The gene change ENST00000421143.7:n.252+35436dup is located in a non-coding part of the SNAP25-AS1 gene, meaning it is an intron variant that is not expected to alter protein function [2]. This variant is completely absent from any known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "This preliminary report evaluates the SNAP25-AS1 variant ENST00000421143.7:n.252+35436dup, located in an intron, which is a non-coding region of the transcript not expected to alter protein function [2]. The variant is completely absent from all known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -1074,7 +1081,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.252+23236_252+23244dup) is an intron variant, meaning it is located within a non-coding transcript region and is not expected to alter protein function [2]. This variant is completely absent from all known variant databases with no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
+      "summary": "The genetic variant in the SNAP25-AS1 gene (ENST00000421143.7:n.252+23236_252+23244dup, located on chromosome 20 at position 10173574) is an intron variant and non-coding transcript variant, which means it is situated in a non-coding region of the transcript and is not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available at all [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Unknown Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -1104,7 +1111,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant ENST00000421143.7:n.252+22427dup is located in an intron, which is a non-coding region of the SNAP25-AS1 gene, and is not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. It is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence, based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "The variant ENST00000421143.7:n.252+22427dup in the SNAP25-AS1 gene is located in an intron and is not expected to alter protein function [2]. This variant is completely absent from all known variant databases, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft classification is a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -1134,7 +1141,7 @@
           "url": null
         }
       ],
-      "summary": "The genetic variant ENST00000421143.7:n.252+22422dup in the SNAP25-AS1 gene is located within an intron (an intervening sequence within a gene) and is not expected to alter protein function [2]. This variant has not been found in any known variant database, meaning there is no population frequency data available [1]. This is currently considered a Variant of Uncertain Significance (VUS) with medium confidence, based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
+      "summary": "This preliminary report evaluates the SNAP25-AS1 gene variant ENST00000421143.7:n.252+22422dup located in an intron, which is a non-coding region of DNA not expected to alter protein function [2]. The variant is not found in any known variant database, meaning there is no population frequency data available [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     },
@@ -1164,24 +1171,35 @@
           "url": null
         }
       ],
-      "summary": "The variant ENST00000421143.7:n.252+18875_252+18876dup in the SNAP25-AS1 gene is an intron variant located in a non-coding transcript [2] and has not been found in any known variant database [1]. Based on a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar, this draft is currently classified as a Variant of Uncertain Significance (VUS) with medium confidence, especially since the consequence is not expected to alter protein function [2].",
+      "summary": "The genetic variant ENST00000421143.7:n.252+18875_252+18876dup is located in an intron (a non-coding region between the protein-coding parts of a gene) on chromosome 20 and is not found in any known variant database [1]. Because it is an intron variant, it is not expected to alter protein function [2]. This draft classification is a Variant of Uncertain Significance (VUS) with medium confidence, determined using a simplified, non-clinical-grade scoring system rather than a real ACMG assessment or ClinVar.",
       "citationCoverageWarning": false,
       "status": "ai_drafted_pending_review"
     }
   ],
-  "failures": [],
+  "failures": [
+    {
+      "variant": "ANKEF1 chrchr20:10031984",
+      "error": "fetch failed"
+    }
+  ],
   "nonSignificantSummary": {
-    "count": 425,
+    "count": 424,
     "note": "Remaining variants were not individually drafted — low-confidence, low/modifier-impact calls a real report also wouldn't discuss variant-by-variant. Counted here for completeness, not hidden.",
     "byConsequence": {
-      "intron_variant": 353,
+      "intron_variant": 352,
       "non_coding_transcript_exon_variant": 55,
       "splice_polypyrimidine_tract_variant": 2,
       "splice_region_variant": 2,
       "5_prime_UTR_variant": 3,
       "synonymous_variant": 2,
-      "3_prime_UTR_variant": 7,
-      "stop_lost": 1
+      "3_prime_UTR_variant": 6,
+      "stop_lost": 1,
+      "missense_variant": 1
+    },
+    "byTier": {
+      "Benign": 384,
+      "VUS": 33,
+      "Likely Benign": 7
     }
   }
 }

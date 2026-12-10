@@ -15,7 +15,7 @@ async function main() {
   const variants = parseVepJsonLines(FIXTURE_JSONL);
   console.log(`Parsed ${variants.length} fixture variants (expected 2).`);
 
-  const [hbb, novel] = await Promise.all(variants.map(annotateVariant));
+  const [hbb, novel] = await Promise.all(variants.map((v) => annotateVariant(v)));
 
   console.log("\n--- rs334/HBB (expect ClinVar match via rsID, Pathogenic) ---");
   console.log({

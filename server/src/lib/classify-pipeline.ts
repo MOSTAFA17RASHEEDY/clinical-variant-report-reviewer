@@ -48,6 +48,7 @@ export function classifyVariant(v: AnnotatedVariant): ClassifiedVariant {
     siftPrediction: v.siftPrediction,
     polyphenPrediction: v.polyphenPrediction,
     populationAf: v.populationAf,
+    populationAfSource: v.populationAfSource,
     hasKnownExistingVariant: v.rsIds.length > 0,
   });
 

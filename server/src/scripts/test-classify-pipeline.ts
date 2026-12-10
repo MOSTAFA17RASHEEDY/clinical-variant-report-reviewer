@@ -19,6 +19,7 @@ function baseVariant(overrides: Partial<AnnotatedVariant>): AnnotatedVariant {
     siftPrediction: null,
     polyphenPrediction: null,
     populationAf: null,
+    populationAfSource: null,
     clinvar: { source: "none", exactMatch: false, records: [] },
     ...overrides,
   };

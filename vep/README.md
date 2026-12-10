@@ -88,8 +88,19 @@ not assumed:
   even eligible for a missense prediction).
 - Plain `--af` (1000 Genomes) came back **empty for all 464 real variants**,
   including ones with real, well-established rsIDs. So population frequency
-  is a genuine, confirmed gap in `--database` mode — not something this
-  project can rely on without the offline cache. The scorer in
-  `server/src/lib/acmg-scorer.ts` treats "no frequency data" as "unknown",
-  never "rare", specifically because of this gap — it must not quietly
-  overstate pathogenicity from a missing data source.
+  is a genuine, confirmed gap in `--database` mode.
+
+  **How the project fills it:** `npm run annotate` batch-fetches each rsID's
+  dbSNP record through NCBI E-utilities (`esummary db=snp`), which carries
+  gnomAD / TOPMed / ALFA / 1000 Genomes frequencies, and attributes a
+  frequency to the variant's exact alt allele
+  (`server/src/lib/population-frequency.ts`). VEP's own `--af` still wins
+  when present (offline-cache runs). esummary reports only one allele per
+  study, so for multi-allelic sites where that allele is the reference
+  (about 150 variants in this sample), annotate falls back to NCBI
+  Variation Services (`/variation/v0/refsnp/{id}`), which has exact counts
+  for each allele. Anything still ambiguous (e.g. small studies only) is
+  left as unknown rather than guessed. Without
+  this, every common SNP fell through to VUS because the BA1-like benign
+  rule could never fire. The scorer in `server/src/lib/acmg-scorer.ts` still
+  treats "no frequency data" as "unknown", never "rare".

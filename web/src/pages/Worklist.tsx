@@ -48,7 +48,12 @@ export function Worklist() {
       <div className="flex items-center gap-4">
         <SummaryStat label="Significant (drafted)" value={report.significantVariantCount} />
         <SummaryStat label="Reviewed" value={Object.keys(review.state.decisions).length} />
-        <SummaryStat label="Not yet significant" value={report.nonSignificantSummary.count} tone="muted" />
+        <SummaryStat
+          label="Not drafted"
+          value={report.nonSignificantSummary.count}
+          detail={formatTierBreakdown(report.nonSignificantSummary.byTier)}
+          tone="muted"
+        />
         <SummaryStat
           label="Approval status"
           value={review.state.approval ? "Approved" : "Pending"}
@@ -104,13 +109,24 @@ export function Worklist() {
   );
 }
 
+const TIER_ORDER = ["Pathogenic", "Likely Pathogenic", "VUS", "Likely Benign", "Benign"];
+
+function formatTierBreakdown(byTier: Record<string, number> | undefined): string | undefined {
+  if (!byTier) return undefined;
+  return TIER_ORDER.filter((t) => byTier[t])
+    .map((t) => `${byTier[t]} ${t}`)
+    .join(" · ");
+}
+
 function SummaryStat({
   label,
   value,
+  detail,
   tone = "default",
 }: {
   label: string;
   value: string | number;
+  detail?: string;
   tone?: "default" | "muted" | "approved" | "pending";
 }) {
   const toneClass = {
@@ -123,6 +139,7 @@ function SummaryStat({
     <div className="bg-surface-container-lowest shadow-sm px-4 py-3 flex flex-col gap-0.5">
       <span className="font-ui text-caption uppercase tracking-wider text-on-surface-variant">{label}</span>
       <span className={`font-headline text-headline-sm ${toneClass}`}>{value}</span>
+      {detail && <span className="font-ui text-caption text-on-surface-variant">{detail}</span>}
     </div>
   );
 }

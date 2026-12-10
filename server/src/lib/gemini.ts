@@ -59,6 +59,14 @@ export async function generateJson<T>(prompt: string, apiKeyOverride?: string): 
       continue;
     }
 
+    // 503 "model is currently experiencing high demand" is transient on the
+    // free tier (hit on 4/40 variants in a real re-draft) — back off and
+    // retry instead of failing the variant outright.
+    if (res.status === 503 && attempt < 2) {
+      await new Promise((r) => setTimeout(r, 5000 * 2 ** attempt));
+      continue;
+    }
+
     if (!res.ok) {
       const body = await res.text();
       throw new GeminiError(`Gemini API request failed: ${res.status} ${res.statusText} — ${body}`);
