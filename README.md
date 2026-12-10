@@ -59,7 +59,7 @@ the way, kept for anyone picking this project back up later.
 `data/input/NA12878.strelka.variants.vcf.gz` is copied directly from
 `Bio Pipeline Dashboard/sarek-reproduction/results/na12878_subset/` — real
 Strelka output from an actual nf-core/sarek run against NA12878
-(chr20:1-10,000,000, GRCh38, 464 variants). Not simulated, not hand-written.
+(chr20:10,000,775-10,199,622, GRCh38, 464 variants). Not simulated, not hand-written.
 
 ## Quick start
 

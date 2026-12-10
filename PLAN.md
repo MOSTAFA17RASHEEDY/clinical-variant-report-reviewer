@@ -19,7 +19,7 @@ context.
 - **Test data is real, not generated**: `data/input/NA12878.strelka.variants.vcf.gz`
   is copied straight from `Bio Pipeline Dashboard/sarek-reproduction/results/
   na12878_subset/` — real Strelka output from an actual nf-core/sarek run,
-  chr20:1-10,000,000 (GRCh38), 464 variants. Not simulated.
+  chr20:10,000,775-10,199,622 (GRCh38), 464 variants. Not simulated.
 - **UI design**: already generated via Stitch, saved in
   `stitch_clinical_variant_report_reviewer/`. `clinical_diagnostic_document_engine/
   DESIGN.md` is the design system source of truth ("archival clinical
